@@ -1,0 +1,11 @@
+target/
+logs/
+allure-results/
+allure-report/
+test-output/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.log
